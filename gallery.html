@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galiwango Isa | Gallery - Multimedia Showcase</title>
+    <meta name="description" content="Image gallery and video showcase of Galiwango Isa's web development projects and interests">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Galiwango Isa</h1>
+        <p>Web Developer | UI/UX Enthusiast | Tech Innovator</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="data.html">Skills & Data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <h2>Multimedia Gallery</h2>
+        <p>Explore my creative work, coding setups, and a featured video about web accessibility.</p>
+
+        <!-- Gallery grid using semantic figure/figcaption -->
+        <section class="gallery-grid">
+            <!-- Figure 1: Image with descriptive alt text -->
+            <figure>
+                <img src="https://picsum.photos/id/26/400/300" alt="Scenic view of a mountain landscape representing my love for nature and exploration" loading="lazy">
+                <figcaption>Mountain Serenity - Inspired by Uganda's Rwenzori ranges. Nature fuels my creativity.</figcaption>
+            </figure>
+
+            <!-- Figure 2: Coding workspace -->
+            <figure>
+                <img src="https://picsum.photos/id/0/400/300" alt="Clean workspace with laptop, coffee, and notebook - my typical coding environment" loading="lazy">
+                <figcaption>My Coding Sanctuary - Organized workspace for focused development sessions.</figcaption>
+            </figure>
+
+            <!-- Figure 3: Team collaboration -->
+            <figure>
+                <img src="https://picsum.photos/id/91/400/300" alt="Diverse team working together on laptops - collaboration in tech" loading="lazy">
+                <figcaption>Collaborative Spirit - Working with peers on group projects at MUST.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Embedded video using <video> element (no <object> needed per requirement, video counts) -->
+        <section>
+            <h3>Featured Video: Why Web Accessibility Matters</h3>
+            <figure>
+                <!-- Using standard video element with controls for accessibility -->
+                <video controls width="100%" poster="https://picsum.photos/id/20/800/450">
+                    <source src="https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4" type="video/mp4">
+                    <!-- Fallback text for browsers that don't support video -->
+                    Your browser does not support the video tag. Watch on <a href="https://www.youtube.com/watch?v=example">YouTube</a>.
+                </video>
+                <figcaption>Accessibility in Action - Learn how semantic HTML benefits everyone. (Sample demo video)</figcaption>
+            </figure>
+            <p><em>Note: Video demonstrates the importance of inclusive design. All media includes descriptive alternatives.</em></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Galiwango Isa - Mbarara University of Science and Technology</p>
+        <p>Built with semantic HTML5 and accessibility-first principles</p>
+    </footer>
+</body>
+</html>

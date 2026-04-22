@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galiwango Isa | Skills & Proficiency Data</title>
+    <meta name="description" content="Complex data table showing skill proficiency levels and academic marks">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Galiwango Isa</h1>
+        <p>Web Developer | UI/UX Enthusiast | Tech Innovator</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="data.html">Skills & Data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <article>
+            <h2>Skill Proficiency & Academic Performance</h2>
+            <p>Below is a detailed breakdown of my technical competencies and academic results. This table uses <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tfoot&gt;</code>, and <code>scope</code> attributes for accessibility.</p>
+
+            <!-- Complex table with scoped headers -->
+            <table>
+                <!-- Table header with scope="col" for column headers -->
+                <thead>
+                    <tr>
+                        <th scope="col">Skill / Course</th>
+                        <th scope="col">Proficiency (%)</th>
+                        <th scope="col">Years Experience</th>
+                        <th scope="col">Latest Grade</th>
+                    </tr>
+                </thead>
+
+                <!-- Table body with scope="row" for row headers -->
+                <tbody>
+                    <tr>
+                        <th scope="row">HTML5 (Semantic)</th>
+                        <td>92%</td>
+                        <td>3 years</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">CSS3 / Flexbox & Grid</th>
+                        <td>88%</td>
+                        <td>3 years</td>
+                        <td>A-</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">JavaScript (ES6+)</th>
+                        <td>75%</td>
+                        <td>2 years</td>
+                        <td>B+</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Git & GitHub</th>
+                        <td>85%</td>
+                        <td>2 years</td>
+                        <td>A-</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Web Accessibility (WCAG)</th>
+                        <td>90%</td>
+                        <td>1.5 years</td>
+                        <td>A</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Responsive Design</th>
+                        <td>89%</td>
+                        <td>2.5 years</td>
+                        <td>A-</td>
+                    </tr>
+                </tbody>
+
+                <!-- Table footer: summary statistics -->
+                <tfoot>
+                    <tr>
+                        <th scope="row">Average / Total</th>
+                        <td>86.5%</td>
+                        <td>2.3 years (avg)</td>
+                        <td>Overall: A-</td>
+                    </tr>
+                </tfoot>
+            </table>
+
+            <p><strong>Key Insight:</strong> Strongest in semantic HTML and accessibility; continuously improving JavaScript and modern frameworks.</p>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Galiwango Isa - Mbarara University of Science and Technology</p>
+        <p>Built with semantic HTML5 and accessibility-first principles</p>
+    </footer>
+</body>
+</html>

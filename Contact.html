@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galiwango Isa | Contact Me</title>
+    <meta name="description" content="Contact form for Galiwango Isa - web development inquiries and collaboration">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <h1>Galiwango Isa</h1>
+        <p>Web Developer | UI/UX Enthusiast | Tech Innovator</p>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="data.html">Skills & Data</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+        <article>
+            <h2>Get In Touch</h2>
+            <p>I'd love to hear from you! Whether it's a project collaboration, a question about web development, or just a friendly hello — fill out the form below.</p>
+
+            <!-- Contact form with HTML5 validation + JavaScript for enhanced user feedback -->
+            <form id="contactForm" action="#" method="post" novalidate>
+                <!-- Name field -->
+                <div class="form-group">
+                    <label for="fullname">Full Name *</label>
+                    <input type="text" id="fullname" name="fullname" required aria-required="true" placeholder="Enter your full name">
+                    <span class="error-message" id="nameError"></span>
+                </div>
+
+                <!-- Email field with HTML5 email type -->
+                <div class="form-group">
+                    <label for="email">Email Address *</label>
+                    <input type="email" id="email" name="email" required aria-required="true" placeholder="you@example.com">
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <!-- Phone field with HTML5 tel type -->
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" placeholder="+256 XXX XXX XXX">
+                    <span class="error-message" id="phoneError"></span>
+                </div>
+
+                <!-- Message field -->
+                <div class="form-group">
+                    <label for="message">Message *</label>
+                    <textarea id="message" name="message" rows="5" required aria-required="true" placeholder="Your message here..."></textarea>
+                    <span class="error-message" id="messageError"></span>
+                </div>
+
+                <button type="submit">Send Message</button>
+                <div id="formSuccess" class="success-message" style="display: none;"></div>
+            </form>
+
+            <aside aria-label="Alternative contact">
+                <h3>Other ways to connect</h3>
+                <p>📧 Email: <a href="mailto:galiwango.isa@must.ac.ug">galiwango.isa@must.ac.ug</a></p>
+                <p>🐙 GitHub: <a href="https://github.com/galiwango-isa">github.com/galiwango-isa</a></p>
+                <p>💼 LinkedIn: Galiwango Isa (Student Portfolio)</p>
+            </aside>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Galiwango Isa - Mbarara University of Science and Technology</p>
+        <p>Built with semantic HTML5 and accessibility-first principles</p>
+    </footer>
+
+    <!-- Client-side form validation script (enhances HTML5 validation) -->
+    <script>
+        (function() {
+            const form = document.getElementById('contactForm');
+            const nameInput = document.getElementById('fullname');
+            const emailInput = document.getElementById('email');
+            const phoneInput = document.getElementById('phone');
+            const messageInput = document.getElementById('message');
+            const nameError = document.getElementById('nameError');
+            const emailError = document.getElementById('emailError');
+            const phoneError = document.getElementById('phoneError');
+            const messageError = document.getElementById('messageError');
+            const successDiv = document.getElementById('formSuccess');
+
+            function validateForm(event) {
+                event.preventDefault();
+                let isValid = true;
+
+                // Clear previous errors
+                nameError.textContent = '';
+                emailError.textContent = '';
+                phoneError.textContent = '';
+                messageError.textContent = '';
+                successDiv.style.display = 'none';
+
+                // Name validation
+                if (!nameInput.value.trim()) {
+                    nameError.textContent = 'Full name is required.';
+                    isValid = false;
+                } else if (nameInput.value.trim().length < 2) {
+                    nameError.textContent = 'Name must be at least 2 characters.';
+                    isValid = false;
+                }
+
+                // Email validation (regex pattern)
+                const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                if (!emailInput.value.trim()) {
+                    emailError.textContent = 'Email address is required.';
+                    isValid = false;
+                } else if (!emailPattern.test(emailInput.value.trim())) {
+                    emailError.textContent = 'Please enter a valid email (e.g., name@domain.com).';
+                    isValid = false;
+                }
+
+                // Phone validation (optional but if provided, validate format - basic)
+                if (phoneInput.value.trim() && !/^[\+\d\s\(\)\-]{8,20}$/.test(phoneInput.value.trim())) {
+                    phoneError.textContent = 'Please enter a valid phone number (digits, spaces, +, -, parentheses).';
+                    isValid = false;
+                }
+
+                // Message validation
+                if (!messageInput.value.trim()) {
+                    messageError.textContent = 'Message cannot be empty.';
+                    isValid = false;
+                } else if (messageInput.value.trim().length < 10) {
+                    messageError.textContent = 'Message must be at least 10 characters.';
+                    isValid = false;
+                }
+
+                if (isValid) {
+                    successDiv.textContent = '✓ Thank you! Your message has been sent. (Demo submission - no actual email sent)';
+                    successDiv.style.display = 'block';
+                    form.reset(); // Clear form after successful demo submission
+                    // Optionally, you can also hide success after 5 seconds
+                    setTimeout(() => {
+                        successDiv.style.display = 'none';
+                    }, 5000);
+                }
+                return false;
+            }
+
+            form.addEventListener('submit', validateForm);
+        })();
+    </script>
+</body>
+</html>

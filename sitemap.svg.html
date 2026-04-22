@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" font-family="Arial, sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="10" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#2c3e50"/>
+    </marker>
+  </defs>
+  
+  <rect width="800" height="500" fill="#f4f4f4" rx="10"/>
+  <text x="400" y="40" text-anchor="middle" font-size="24" font-weight="bold" fill="#2c3e50">📊 Sitemap - Professional Portfolio</text>
+  
+  <!-- Index (Home) node -->
+  <rect x="320" y="70" width="160" height="50" rx="8" fill="#1abc9c" stroke="#16a085" stroke-width="2"/>
+  <text x="400" y="100" text-anchor="middle" fill="white" font-weight="bold">index.html (Home)</text>
+  
+  <!-- About node -->
+  <rect x="80" y="200" width="140" height="50" rx="8" fill="#3498db" stroke="#2980b9" stroke-width="2"/>
+  <text x="150" y="230" text-anchor="middle" fill="white">about.html</text>
+  
+  <!-- Gallery node -->
+  <rect x="280" y="200" width="140" height="50" rx="8" fill="#e67e22" stroke="#d35400" stroke-width="2"/>
+  <text x="350" y="230" text-anchor="middle" fill="white">gallery.html</text>
+  
+  <!-- Data node -->
+  <rect x="480" y="200" width="140" height="50" rx="8" fill="#9b59b6" stroke="#8e44ad" stroke-width="2"/>
+  <text x="550" y="230" text-anchor="middle" fill="white">data.html</text>
+  
+  <!-- Contact node -->
+  <rect x="680" y="200" width="140" height="50" rx="8" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  <text x="750" y="230" text-anchor="middle" fill="white">contact.html</text>
+  
+  <!-- Arrows from index to subpages -->
+  <line x1="360" y1="120" x2="150" y2="195" stroke="#2c3e50" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="380" y1="120" x2="350" y2="195" stroke="#2c3e50" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="420" y1="120" x2="550" y2="195" stroke="#2c3e50" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="440" y1="120" x2="750" y2="195" stroke="#2c3e50" stroke-width="2" marker-end="url(#arrow)"/>
+  
+  <text x="400" y="450" text-anchor="middle" font-size="14" fill="#555">All pages interconnected via relative hyperlinks in &lt;nav&gt; menu</text>
+</svg>
